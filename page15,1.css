@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    margin: 20px;
+}
+
+h1 {
+    color: #333;
+}
+
+.subtitle {
+    color: gray;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.project {
+    border: 1px solid #7895C8;
+    padding: 15px;
+    background-color: white;
+}
+
+/* Tablet */
+
+@media screen and (min-width: 640px) {
+
+    .grid-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+/* Desktop */
+
+@media screen and (min-width: 1025px) {
+
+    .grid-container {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+}
