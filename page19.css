@@ -1,0 +1,30 @@
+
+body {
+    text-align: center;
+    font-family: Arial;
+}
+
+table {
+    margin: auto;
+    border-spacing: 30px;
+}
+
+td {
+    padding: 15px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.diagonal {
+    transform: rotate(-45deg);
+}
+
+input {
+    width: 15px;
+    text-align: center;
+}

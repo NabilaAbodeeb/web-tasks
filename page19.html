@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Compass Game</title>
+
+    <link rel="stylesheet" href="page19.css">
+</head>
+
+<body>
+
+    <h2>Compass Game</h2>
+
+    <table>
+
+        <tr>
+            <td>
+                <span id="E">E</span>
+            </td>
+
+            <td>
+                <button class="diagonal" onclick="swap1()">↔</button>
+            </td>
+
+            <td>
+                <span id="S">S</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <button onclick="swap2()">↕</button>
+            </td>
+
+            <td>
+                <button class="diagonal" onclick="swap3()">↔</button>
+            </td>
+
+            <td>
+                <span id="W">W</span>
+            </td>
+        </tr>
+
+        <tr>
+            <td>
+                <span id="N">N</span>
+            </td>
+
+            <td></td>
+
+            <td></td>
+        </tr>
+
+    </table>
+
+    <h3>Update Directions</h3>
+
+    <input type="text" id="inputE" maxlength="1" disabled>
+    <input type="text" id="inputS" maxlength="1" disabled>
+    <input type="text" id="inputN" maxlength="1" disabled>
+    <input type="text" id="inputW" maxlength="1" disabled>
+
+    <br><br>
+
+    <button onclick="restart()">Restart</button>
+
+    <button id="updateButton" onclick="updateDirections()" disabled>
+        Update
+    </button>
+
+    <script src="page19.js"></script>
+
+</body>
+
+</html>
